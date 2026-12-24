@@ -42,7 +42,7 @@ const LAB = {
       ["Final Project: Analytical Exposition", "Your Own Final Project", "slides/unit3-tp3-4.pdf", 16]
     ],
     u4: [
-      ["Hortatory Structure, Health Words & Survey Data", "Why Should We Live Healthy?", "slides/unit4-tp4-1.pdf", 24],
+      ["Hortatory Structure, Health Words & Survey Data", "Why Should We Live Healthy?", "slides/unit4-tp4-1.pdf", 25],
       ["Modal Verbs, Imperatives & Persuasion", "The Language of Advice and Action", "slides/unit4-tp4-2.pdf", 25],
       ["Judging & Improving Recommendations", "Is Our Idea Realistic Enough?", "slides/unit4-tp4-3.pdf", 14],
       ["Final Project: Hortatory Exposition", "Your Own Campaign", "slides/unit4-tp4-4.pdf", 17]
