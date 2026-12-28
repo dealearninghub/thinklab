@@ -36,15 +36,15 @@ const LAB = {
       ["Group Project: Motion Comic", "Project Day", "slides/unit2-tp2-3.pdf", 20]
     ],
     u3: [
-      ["Because, So, Although & Text Structure", "Why Are Our Classrooms So Hot?", "slides/unit3-tp3-1.pdf", 30],
-      ["Cause and Effect & Claim, Evidence, Reasoning", "Let the Data Speak for You", "slides/unit3-tp3-2.pdf", 28],
-      ["Evaluating Arguments: Data, Source & Bias", "Is This Argument Strong Enough?", "slides/unit3-tp3-3.pdf", 19],
+      ["Because, So, Although & Text Structure", "Why Are Our Classrooms So Hot?", "slides/unit3-tp3-1.pdf", 31],
+      ["Cause and Effect & Claim, Evidence, Reasoning", "Let the Data Speak for You", "slides/unit3-tp3-2.pdf", 30],
+      ["Evaluating Arguments: Data, Source & Bias", "Is This Argument Strong Enough?", "slides/unit3-tp3-3.pdf", 20],
       ["Final Project: Analytical Exposition", "Your Own Final Project", "slides/unit3-tp3-4.pdf", 16]
     ],
     u4: [
-      ["Hortatory Structure, Health Words & Survey Data", "Why Should We Live Healthy?", "slides/unit4-tp4-1.pdf", 25],
-      ["Modal Verbs, Imperatives & Persuasion", "The Language of Advice and Action", "slides/unit4-tp4-2.pdf", 25],
-      ["Judging & Improving Recommendations", "Is Our Idea Realistic Enough?", "slides/unit4-tp4-3.pdf", 14],
+      ["Hortatory Structure, Health Words & Survey Data", "Why Should We Live Healthy?", "slides/unit4-tp4-1.pdf", 26],
+      ["Modal Verbs, Imperatives & Persuasion", "The Language of Advice and Action", "slides/unit4-tp4-2.pdf", 27],
+      ["Judging & Improving Recommendations", "Is Our Idea Realistic Enough?", "slides/unit4-tp4-3.pdf", 15],
       ["Final Project: Hortatory Exposition", "Your Own Campaign", "slides/unit4-tp4-4.pdf", 17]
     ]
   },
