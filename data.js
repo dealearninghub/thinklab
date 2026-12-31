@@ -320,7 +320,11 @@ const LAB = {
         ["Claim-Evidence-Reasoning", "https://www.youtube.com/watch?v=nKgKZGP4LrU"],
         ["Green Journalism", "https://www.youtube.com/watch?v=znuw7j49cTw"],
         ["Analytical Exposition Text", "https://www.youtube.com/watch?v=Z6n6WBr88eY"],
-        ["Claim, Evidence, Reasoning (CER)", "https://www.youtube.com/watch?v=kcDudJcMbDw"]
+        ["Claim, Evidence, Reasoning (CER)", "https://www.youtube.com/watch?v=kcDudJcMbDw"],
+        ["Lesson 3.1: Why Are Our Classrooms So Hot?", "https://youtu.be/n1-pKRXIIh0"],
+        ["Lesson 3.2: Let the Data Speak", "https://youtu.be/0qYdfGZBnH8"],
+        ["Lesson 3.3: Is This Argument Strong Enough?", "https://youtu.be/ud5QNOhy-7U"],
+        ["Lesson 3.4: Your Own Final Project", "https://youtu.be/f_s8BVA6XVU"]
       ],
       inspirasi: [["Environmental Campaign Videos", yt("environmental campaign video students")]]
     },
@@ -405,7 +409,11 @@ const LAB = {
         ["Evaluate Advice", "https://www.youtube.com/watch?v=AFpnDNF6kpI"],
         ["Hortatory Exposition Text", "https://www.youtube.com/watch?v=zzzugRNToe0"],
         ["Modal Verbs for Advice", "https://www.youtube.com/watch?v=MHhA8NjMmpk"],
-        ["Logos, Pathos, Ethos", "https://www.youtube.com/watch?v=_1AE-bj-UQ0"]
+        ["Logos, Pathos, Ethos", "https://www.youtube.com/watch?v=_1AE-bj-UQ0"],
+        ["Lesson 4.1: Why Should We Live Healthy?", "https://youtu.be/ilg1HizYAtQ"],
+        ["Lesson 4.2: The Language of Advice and Action", "https://youtu.be/giDIv71qS4c"],
+        ["Lesson 4.3: Is Our Idea Realistic?", "https://youtu.be/P4AhcEn6sEA"],
+        ["Lesson 4.4: Your Own Campaign", "https://youtu.be/qTHxnqg4-Nc"]
       ],
       inspirasi: [["Healthy Lifestyle for Teens", yt("healthy lifestyle tips for teenagers")]]
     }
